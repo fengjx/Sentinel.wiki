@@ -1,2 +1,0 @@
-- [使用文档](https://blog.fengjx.com/sentinel-dashboard-apollo-wiki/#%E8%AF%B4%E6%98%8E)
-- [不改一行源码，让 sentinel-dashboard 所有配置支持 apollo 持久化](http://blog.fengjx.com/sentinel-dashboard-apollo/#sentinel-dashboard-apollo)
