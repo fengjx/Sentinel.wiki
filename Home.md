@@ -5,10 +5,5 @@ sentinel-dashboard-apollo 是从官方 [Sentinel](https://github.com/alibaba/Sen
 
 ## 交流群
 
-- 微信交流群
+<img width="569" alt="image" src="https://user-images.githubusercontent.com/4881720/188255153-65678e7b-1f8e-4058-8995-b2410ad06cad.png">
 
-  <img width="381" alt="image" src="https://user-images.githubusercontent.com/4881720/182337939-76f684bf-447e-4f9c-aba4-a1a9395e5cea.png">
-
-- 群二维码失效，可以加我个人微信，备注来意，拉你进群
-
-  <img width="382" alt="image" src="https://user-images.githubusercontent.com/4881720/182338057-9528e05c-c137-4c6c-a788-5411b1fafc82.png">
